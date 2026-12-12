@@ -1,14 +1,12 @@
 # Anonymised artifact
 
-Code, protocol and run outputs for two submissions:
+Code, protocol and run outputs for submissions:
 
 * **Paper J** (journal): leak-free, day-ordered benchmark of continual intrusion detection
   (architectures, Fisher regularisers, replay, adapters, joint training).
 * **Paper C** (conference): conformal false-alarm control under daily drift and under the
   post-quantum TLS handshake shift.
 
-Nothing in this package identifies the authors. Paths such as `/content/...` inside result files
-are those of a hosted notebook runtime.
 
 ## Layout
 
