@@ -1,0 +1,194 @@
+{
+ "ariel": {
+  "210": {
+   "n": 100,
+   "client_bytes": 693.0,
+   "client_pkts": 2.0,
+   "server_bytes": 1330.0,
+   "server_pkts": 2.5,
+   "max_pkt": 1380.0
+  },
+  "211": {
+   "n": 100,
+   "client_bytes": 1915.0,
+   "client_pkts": 2.0,
+   "server_bytes": 1289.5,
+   "server_pkts": 2.0,
+   "max_pkt": 1380.0
+  },
+  "220": {
+   "n": 100,
+   "client_bytes": 478.0,
+   "client_pkts": 3.0,
+   "server_bytes": 3790.0,
+   "server_pkts": 6.0,
+   "max_pkt": 1500.0
+  },
+  "221": {
+   "n": 100,
+   "client_bytes": 478.0,
+   "client_pkts": 3.0,
+   "server_bytes": 3813.5,
+   "server_pkts": 6.0,
+   "max_pkt": 1500.0
+  },
+  "310": {
+   "n": 100,
+   "client_bytes": 654.0,
+   "client_pkts": 1.0,
+   "server_bytes": 3253.0,
+   "server_pkts": 2.0,
+   "max_pkt": 1822.5
+  },
+  "311": {
+   "n": 100,
+   "client_bytes": 1876.0,
+   "client_pkts": 1.0,
+   "server_bytes": 4340.0,
+   "server_pkts": 2.0,
+   "max_pkt": 2840.0
+  },
+  "320": {
+   "n": 100,
+   "client_bytes": 629.0,
+   "client_pkts": 1.0,
+   "server_bytes": 2485.0,
+   "server_pkts": 2.0,
+   "max_pkt": 1897.0
+  },
+  "321": {
+   "n": 100,
+   "client_bytes": 1851.0,
+   "client_pkts": 1.0,
+   "server_bytes": 3573.0,
+   "server_pkts": 2.0,
+   "max_pkt": 2073.0
+  },
+  "410": {
+   "n": 100,
+   "client_bytes": 118.0,
+   "client_pkts": 1.0,
+   "server_bytes": 3487.5,
+   "server_pkts": 4.0,
+   "max_pkt": 1500.0
+  },
+  "411": {
+   "n": 100,
+   "client_bytes": 118.0,
+   "client_pkts": 1.0,
+   "server_bytes": 3543.0,
+   "server_pkts": 4.0,
+   "max_pkt": 1500.0
+  },
+  "420": {
+   "n": 100,
+   "client_bytes": 570.0,
+   "client_pkts": 1.0,
+   "server_bytes": 2480.0,
+   "server_pkts": 2.0,
+   "max_pkt": 1500.0
+  },
+  "421": {
+   "n": 100,
+   "client_bytes": 1839.0,
+   "client_pkts": 2.0,
+   "server_bytes": 3619.0,
+   "server_pkts": 3.0,
+   "max_pkt": 1500.0
+  }
+ },
+ "cesnet": {
+  "days": [
+   "20211004",
+   "20211005",
+   "20211006",
+   "20211007",
+   "20211008",
+   "20211009",
+   "20211010",
+   "20211011",
+   "20211012",
+   "20211013",
+   "20211014",
+   "20211015",
+   "20211016",
+   "20211017"
+  ],
+  "flows": [
+   100113,
+   100194,
+   99567,
+   99872,
+   100478,
+   99586,
+   99465,
+   100498,
+   99334,
+   100045,
+   99228,
+   99859,
+   99579,
+   100253
+  ],
+  "categories": [
+   "Advertising",
+   "Analytics & Telemetry",
+   "Antivirus",
+   "Authentication services",
+   "File sharing",
+   "Games",
+   "Information Systems",
+   "Instant messaging",
+   "Internet Banking",
+   "Mail",
+   "Music",
+   "Notification services",
+   "Other services and APIs",
+   "Remote Desktop",
+   "Search",
+   "Social",
+   "Software updates",
+   "Streaming media",
+   "Videoconferencing",
+   "Virtual assistant",
+   "Weather services"
+  ],
+  "class_share": {
+   "Advertising": 0.10788722461162559,
+   "Analytics & Telemetry": 0.08171831044346102,
+   "Antivirus": 0.07701826302097677,
+   "Authentication services": 0.05307026610236533,
+   "File sharing": 0.06909663386194263,
+   "Games": 0.021349416445945877,
+   "Information Systems": 0.014903391887822578,
+   "Instant messaging": 0.020122726242086417,
+   "Internet Banking": 0.0034089828055942797,
+   "Mail": 0.04095643211253219,
+   "Music": 0.03664191589697519,
+   "Notification services": 0.019620605820448316,
+   "Other services and APIs": 0.12292723330932406,
+   "Remote Desktop": 0.0019426767310100847,
+   "Search": 0.038771993697029696,
+   "Social": 0.07580730878474698,
+   "Software updates": 0.0436429909496728,
+   "Streaming media": 0.10320005207174743,
+   "Videoconferencing": 0.05070057243158609,
+   "Virtual assistant": 0.0002524907533308394,
+   "Weather services": 0.01696051201977582
+  },
+  "first_flight_median": {
+   "classical": [
+    517.0,
+    1.0,
+    3847.0,
+    3.0
+   ],
+   "injected": [
+    1733.0,
+    2.0,
+    4935.0,
+    4.0
+   ]
+  }
+ }
+}

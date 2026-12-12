@@ -1,0 +1,40 @@
+{
+ "arch": "lstm",
+ "seed": 2,
+ "detect_pqc_acc": {
+  "random": 0.75,
+  "hold_out_os2": 0.5125,
+  "hold_out_os3": 0.4975,
+  "hold_out_os4": 0.475
+ },
+ "client_type": {
+  "before_update": {
+   "classical": 0.8666666666666667,
+   "pqc": 0.5083333333333333
+  },
+  "ft": {
+   "classical": 0.55,
+   "pqc": 0.85
+  },
+  "replay": {
+   "classical": 0.775,
+   "pqc": 0.8333333333333334,
+   "buffer": 60
+  },
+  "diag": {
+   "classical": 0.6333333333333333,
+   "pqc": 0.775,
+   "lam": 100.0
+  },
+  "layerblock": {
+   "classical": 0.7,
+   "pqc": 0.7583333333333333,
+   "lam": 100.0
+  },
+  "joint": {
+   "classical": 0.8416666666666667,
+   "pqc": 0.8416666666666667
+  }
+ },
+ "seconds": 304.7280173301697
+}

@@ -1,0 +1,40 @@
+{
+ "arch": "transformer",
+ "seed": 3,
+ "detect_pqc_acc": {
+  "random": 0.8041666666666667,
+  "hold_out_os2": 0.5425,
+  "hold_out_os3": 0.745,
+  "hold_out_os4": 0.72
+ },
+ "client_type": {
+  "before_update": {
+   "classical": 0.7916666666666666,
+   "pqc": 0.5333333333333333
+  },
+  "ft": {
+   "classical": 0.575,
+   "pqc": 0.775
+  },
+  "replay": {
+   "classical": 0.7916666666666666,
+   "pqc": 0.7916666666666666,
+   "buffer": 60
+  },
+  "diag": {
+   "classical": 0.6333333333333333,
+   "pqc": 0.7833333333333333,
+   "lam": 100.0
+  },
+  "layerblock": {
+   "classical": 0.7,
+   "pqc": 0.7916666666666666,
+   "lam": 100.0
+  },
+  "joint": {
+   "classical": 0.8583333333333333,
+   "pqc": 0.8083333333333333
+  }
+ },
+ "seconds": 80.23252153396606
+}

@@ -1,0 +1,40 @@
+{
+ "arch": "gru",
+ "seed": 0,
+ "detect_pqc_acc": {
+  "random": 0.7666666666666667,
+  "hold_out_os2": 0.565,
+  "hold_out_os3": 0.5075,
+  "hold_out_os4": 0.7
+ },
+ "client_type": {
+  "before_update": {
+   "classical": 0.9083333333333333,
+   "pqc": 0.55
+  },
+  "ft": {
+   "classical": 0.6916666666666667,
+   "pqc": 0.9
+  },
+  "replay": {
+   "classical": 0.8583333333333333,
+   "pqc": 0.8833333333333333,
+   "buffer": 60
+  },
+  "diag": {
+   "classical": 0.75,
+   "pqc": 0.875,
+   "lam": 100.0
+  },
+  "layerblock": {
+   "classical": 0.75,
+   "pqc": 0.9,
+   "lam": 100.0
+  },
+  "joint": {
+   "classical": 0.9083333333333333,
+   "pqc": 0.875
+  }
+ },
+ "seconds": 313.9694411754608
+}

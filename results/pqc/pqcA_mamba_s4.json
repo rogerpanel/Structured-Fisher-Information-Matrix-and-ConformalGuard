@@ -1,0 +1,40 @@
+{
+ "arch": "mamba",
+ "seed": 4,
+ "detect_pqc_acc": {
+  "random": 0.6833333333333333,
+  "hold_out_os2": 0.49,
+  "hold_out_os3": 0.49,
+  "hold_out_os4": 0.41
+ },
+ "client_type": {
+  "before_update": {
+   "classical": 0.6833333333333333,
+   "pqc": 0.5666666666666667
+  },
+  "ft": {
+   "classical": 0.6833333333333333,
+   "pqc": 0.7166666666666667
+  },
+  "replay": {
+   "classical": 0.7333333333333333,
+   "pqc": 0.7416666666666667,
+   "buffer": 60
+  },
+  "diag": {
+   "classical": 0.7333333333333333,
+   "pqc": 0.7416666666666667,
+   "lam": 100.0
+  },
+  "layerblock": {
+   "classical": 0.6916666666666667,
+   "pqc": 0.675,
+   "lam": 100.0
+  },
+  "joint": {
+   "classical": 0.6916666666666667,
+   "pqc": 0.675
+  }
+ },
+ "seconds": 386.87477684020996
+}
