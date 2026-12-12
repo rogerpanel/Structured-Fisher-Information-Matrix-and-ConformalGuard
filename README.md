@@ -1,12 +1,11 @@
-# Anonymised artifact
+# Anonymised artifact for: Calibrated Until Tomorrow: Continual Intrusion Detection under Daily Drift and the Post-Quantum TLS Shift
+## Anonymised artifact for: Remembering, Calibrating, Migrating: Continual Intrusion Detection under Traffic Drift and Post-Quantum TLS
 
 Code, protocol and run outputs for submissions:
 
-* **Paper J** (journal): leak-free, day-ordered benchmark of continual intrusion detection
-  (architectures, Fisher regularisers, replay, adapters, joint training).
-* **Paper C** (conference): conformal false-alarm control under daily drift and under the
-  post-quantum TLS handshake shift.
+* **Paper J** (journal): Remembering, Calibrating, Migrating: Continual Intrusion Detection under Traffic Drift and Post-Quantum TLS.
 
+* **Paper C** (conference): Calibrated Until Tomorrow: Continual Intrusion Detection under Daily Drift and the Post-Quantum TLS Shift.
 
 ## Layout
 
